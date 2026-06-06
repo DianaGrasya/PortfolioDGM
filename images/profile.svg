@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-label="Profile photo placeholder">
+  <defs>
+    <linearGradient id="pg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a2620"/>
+      <stop offset="100%" style="stop-color:#141210"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" rx="32" fill="url(#pg)"/>
+  <circle cx="320" cy="248" r="72" fill="rgba(196,165,116,0.35)"/>
+  <ellipse cx="320" cy="448" rx="132" ry="104" fill="rgba(196,165,116,0.22)"/>
+</svg>

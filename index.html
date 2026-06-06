@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio — developer and designer showcase" />
+  <title>Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=6" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a href="#" class="logo">Portfolio</a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+        <span class="sr-only">Menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul id="nav-menu" class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#details">Details</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-layout">
+        <div class="hero-inner">
+          <p class="hero-kicker">Hello, I'm</p>
+          <h1 id="hero-title" class="hero-title">Diane Grace</h1>
+          <p class="hero-role">Frontend Developer · UI Designer · Creative Thinker</p>
+          <p class="hero-lede">
+            Turning ideas into responsive and efficient digital solutions.          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <figure class="hero-photo-wrap">
+          <picture>
+            <source srcset="images/Diane.jpeg" type="image/jpeg" />
+            <img class="hero-photo" src="images/Diane.jpeg" alt="Portrait of Diane Grace" width="640" height="640" decoding="async" fetchpriority="high" />
+          </picture>
+        </figure>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-blob"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I am a Bachelor of Science in Information Technology graduate passionate about developing user-friendly and reliable digital solutions.
+              I enjoy creating clean interfaces, solving technical problems, and learning new technologies that improve both functionality and user experience.
+            </p>
+            <p>
+              During my academic and internship experiences, I worked on system development, debugging, UI improvements, and collaborative projects that strengthened my technical and communication skills.
+              I am eager to continue growing in the field of technology and contribute to meaningful and innovative projects.
+            </p>
+          </div>
+          <ul class="about-highlights">
+            <li><strong>Focus</strong> — Design, UI/UX, Performance</li>
+            <li><strong>Currently</strong> — Improving my development and problem-solving skills</li>
+            <li><strong>Based in</strong> — Tagum City, Philippines</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="details" class="section details">
+      <div class="container">
+        <h2 class="section-title">Details</h2>
+        <p class="section-intro"> Here are some of my details </p>        <dl class="detail-grid">
+          <div class="detail-row">
+            <dt>Full name</dt>
+            <dd>Diane Grace M. Manliguis</dd>
+          </div>
+          <div class="detail-row">
+            <dt>Email</dt>
+            <dd><a href="mailto:manliguisdianegrace@gmail.com">manliguisdianegrace@gmail.com</a></dd>
+          </div>
+          <div class="detail-row">
+            <dt>Phone</dt>
+            <dd><a href="tel:+10000000000">+63 9926803141</a> <span class="detail-note"></span></dd>
+          </div>
+          <div class="detail-row">
+            <dt>Location</dt>
+            <dd>Tagum City, Philippines </dd>
+          </div>
+          <div class="detail-row">
+            <dt>Education</dt>
+            <dd>Bachelor of Science in Information Technology - Davao del Norte State College</dd>
+          </div>
+          <div class="detail-row">
+            <dt>Languages</dt>
+            <dd>English , Tagalog …</dd>
+          </div>
+          <div class="detail-row">
+            <dt>Availability</dt>
+            <dd>Open to roles / Freelance / Remote </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <ul class="skill-tags" aria-label="Skills and technologies">
+          <li>HTML / CSS</li>
+          <li>JavaScript</li>
+          <li>TypeScript</li>
+          <li>Git</li>
+          <li>Figma</li>
+          <li>Canva</li>
+          <li>Editing</li>
+          <li>Accessibility</li>
+          <li>Communication</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="certificates" class="section certificates">
+      <div class="container">
+        <h2 class="section-title">Certificates</h2>
+        <p class="section-intro"> Here are some of my certificates and workshop credentials. </p>
+        <div class="certificate-grid">
+          <article class="cert-card">
+            <figure class="cert-photo">
+              <picture>
+                <source srcset="images/certificates/cert-ojt-completion.jpg?v=2" type="image/jpeg" />
+                <img src="images/certificates/cert-ojt-completion.jpg?v=2" alt="Certificate of Completion for On-The-Job Training — Provincial Government of Davao del Norte" loading="lazy" decoding="async" width="640" height="400" />
+              </picture>
+            </figure>
+            <div class="cert-content">
+              <h3 class="cert-title">Certificate of Completion (486 Hours OJT)</h3>
+              <p class="cert-issuer">Provincial Government of Davao del Norte</p>
+              <p class="cert-meta">Completed <time datetime="2026-06-04">4 June 2026</time> · eGov Software Development Team</p>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <figure class="cert-photo">
+              <picture>
+                <source srcset="images/certificates/cert-jobsync-appreciation.jpg" type="image/jpeg" />
+                <img src="images/certificates/cert-jobsync-appreciation.jpg" alt="Certificate of Appreciation for JobSync development — Local Government Unit of Asuncion" loading="lazy" decoding="async" width="640" height="400" />
+              </picture>
+            </figure>
+            <div class="cert-content">
+              <h3 class="cert-title">Certificate of Appreciation</h3>
+              <p class="cert-issuer">Local Government Unit of Asuncion</p>
+              <p class="cert-meta">Presented <time datetime="2026-05-04">4 May 2026</time> · For Capstone Project "JobSync"</p>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <figure class="cert-photo">
+              <picture>
+                <source srcset="images/certificates/cert-01.jpg" type="image/jpeg" />
+                <source srcset="images/certificates/cert-01.png" type="image/png" />
+                <img src="images/certificates/cert-01.jpg" alt="Certificate of Participation: HABI Workshop — National Innovation Council, 2025 National Innovation Day" loading="lazy" decoding="async" width="640" height="400" />
+              </picture>
+            </figure>
+            <div class="cert-content">
+              <h3 class="cert-title">HABI: Huddle, Analyze, Build, Innovate Workshop</h3>
+              <p class="cert-issuer">National Innovation Council · 2025 National Innovation Day</p>
+              <p class="cert-meta">Participated <time datetime="2025-04-28">28 April 2025</time> · Ref <span class="cert-id">0425-0213</span></p>
+            </div>
+          </article>
+          <article class="cert-card">
+            <figure class="cert-photo">
+              <picture>
+                <source srcset="images/certificates/cert-02.jpg" type="image/jpeg" />
+                <source srcset="images/certificates/cert-02.png" type="image/png" />
+                <img src="images/certificates/cert-02.jpg" alt="Certificate of completion: Getting Started with Cisco Packet Tracer — Cisco Networking Academy" loading="lazy" decoding="async" width="640" height="400" />
+              </picture>
+            </figure>
+            <div class="cert-content">
+              <h3 class="cert-title">Getting Started with Cisco Packet Tracer</h3>
+              <p class="cert-issuer">Cisco Networking Academy</p>
+              <p class="cert-meta">Completed <time datetime="2024-01-29">29 January 2024</time></p>
+            </div>
+          </article>
+          <article class="cert-card">
+            <figure class="cert-photo">
+              <picture>
+                <source srcset="images/certificates/cert-03.jpg" type="image/jpeg" />
+                <source srcset="images/certificates/cert-03.png" type="image/png" />
+                <img src="images/certificates/cert-03.jpg" alt="Certificate of completion: The Power of Color in Graphic Design — Davao del Norte State College" loading="lazy" decoding="async" width="640" height="400" />
+              </picture>
+            </figure>
+            <div class="cert-content">
+              <h3 class="cert-title">The Power of Color in Graphic Design</h3>
+              <p class="cert-issuer">Davao del Norte State College · Advanced Seminar Series</p>
+              <p class="cert-meta">Completed <time datetime="2025-11-05">5 November 2025</time></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-intro">
+          A selection of key systems I've developed and contributed to during my academic capstone and government internship experiences.
+        </p>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-preview project-preview-jobsync" role="img" aria-label="JobSync landing page — AI-powered job matching for Municipality of Asuncion"></div>
+            <div class="project-body">
+              <span class="project-tag">Capstone Project</span>
+              <h3 class="project-title">JobSync</h3>
+              <p class="project-desc">
+                AI-powered job matching platform for the Municipality of Asuncion, Davao del Norte—helping residents find municipal hall jobs, PESO training programs, and opportunities matched to their skills and experience.
+              </p>
+              <div class="project-links">
+                <a href="https://jobsync-asuncion-ph.vercel.app/#features" class="link-arrow" target="_blank" rel="noopener noreferrer">Open link</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-preview project-preview-dtr" role="img" aria-label="DTR System Landing Page — Attendance monitoring for Provincial Government of Davao del Norte"></div>
+            <div class="project-body">
+              <span class="project-tag">Internship Project</span>
+              <h3 class="project-title">Daily Time Record (DTR) System</h3>
+              <p class="project-desc">
+                An official attendance monitoring platform developed for the Provincial Government of Davao del Norte. I designed and implemented the DTR Admin Supervisor Dashboard, creating an interface to manage employee profiles, review justifications, track time record statistics, and handle pass slip requests.
+              </p>
+              <div class="project-links">
+                <span style="font-size: 0.85rem; font-weight: 500; color: var(--text-muted);">Provincial Government of Davao del Norte</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container contact-inner">
+        <h2 class="section-title">Contact</h2>
+        <p class="contact-lede">
+          Interested in working together? Reach out—I'd love to hear from you.
+        </p>
+        <a class="contact-email" href="mailto:manliguisdianegrace@gmail.com">manliguisdianegrace@gmail.com</a>
+        <ul class="social-list" aria-label="Social links">
+          <li><a href="https://github.com/DianaGrasya" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/diane-grace-manliguis-aaa25a37a/?skipRedirect=true" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.facebook.com/dayanagrasyaa" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Diane Grace. Built with HTML & CSS.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

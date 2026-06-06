@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-label="Certificate image placeholder">
+  <defs>
+    <linearGradient id="c3" x1="100%" y1="50%" x2="0%" y2="50%">
+      <stop offset="0%" style="stop-color:#221e1a"/>
+      <stop offset="100%" style="stop-color:#120f0c"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="12" fill="url(#c3)"/>
+  <rect x="48" y="48" width="544" height="304" rx="8" fill="none" stroke="rgba(196,165,116,0.35)" stroke-width="2"/>
+  <path d="M320 120 L380 260 L260 260 Z" fill="rgba(196,165,116,0.18)"/>
+</svg>
